@@ -5,7 +5,6 @@ Subject: [PATCH] fix(amdgpu): keep Panel Self Refresh and Panel Replay off
  under Stela, whose own flip pacing reads vblank sequences a self-refreshing
  panel stops, where a Cezanne laptop's eDP flickered
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 ---
  drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c | 9 ++++++++-
  1 file changed, 8 insertions(+), 1 deletion(-)
